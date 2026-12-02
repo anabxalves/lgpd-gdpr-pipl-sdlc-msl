@@ -1,0 +1,12 @@
+﻿tipo_documento,situacao_triagem,decisao_triagem,acesso,tipo_estudo,metodo,idioma,status,fase_ciclo,camada,grau_automacao,jurisdicao,cobertura_r,mecanismo,base_leitura,uso_no_texto,sim_nao
+Artigo de periódico,Título-Resumo,Incluir,Aberto,Experimental,Quantitativo,pt,Pendente,Requisitos,Decisória,Manual,LGPD,atende,Policy/Compliance as Code,Palavras-chave,Caracterização,Sim
+Artigo de conferência,Texto Completo,Excluir,Fechado,Quase-experimental,Qualitativo,en,Em Progresso,Projeto/Arquitetura,Normativa,Semi-automatizado,GDPR,atende parcialmente,IaC com políticas,Texto completo,Comparação regulatória,Não
+Livro,,Dúvida,Não verificado,Observacional,Misto,es,Concluído,Implementação,Técnica,Automatizado,PIPL,não atende,Privacy by Design/Engineering,Documentação pública,Discussão,
+Capítulo de livro,,,,Survey,,de,,Teste/Verificação,,Não se aplica,Outros,não declarado,Modelagem de ameaças e riscos,Título,Fundamentação teórica,
+Tese/Dissertação,,,,Estudo de Caso,,id,,Integração e entrega (CI/CD),,,Geral,,Análise automatizada de código,Resumo,Sem uso direto,
+Relatório técnico,,,,Revisão Sistemática,,,,Operação e monitoramento,,,,,Rastreabilidade e auditoria,"Título, Resumo, Palavras-chave",,
+Pré-print,,,,Revisão Integrativa,,,,Transversal,,,,,Gestão de consentimento e dados,"Resumo, Texto completo",,
+Outro,,,,Meta-análise,,,,Não declarada,,,,,Análise automatizada de requisitos e documentos (NLP/IA),,,
+,,,,Teórico/Conceitual,,,,,,,,,Outro,,,
+,,,,Proposta de solução,,,,,,,,,Não se aplica,,,
+,,,,Outro,,,,,,,,,,,,

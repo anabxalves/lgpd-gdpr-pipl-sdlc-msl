@@ -1,0 +1,17 @@
+﻿status,data,string,dim_1,dim_2,dim_3,dim_4,dim_5,dim_6,dim_7,obs_acm,obs_ieee,obs_capes
+Refinada,2026-08-26,"(""software development"" OR ""software engineering"" OR SDLC OR DevOps OR ""CI/CD"") 
+AND 
+(compliance OR governance OR ""data protection"" OR privacy)",X,,X,,,,,"Foi refinado para o último ano (Past year). Total de 4,488 Results. Muito abrangente, necessidade de restringir mais os critérios. Resultados referenciando diversas áreas que não são de interesse da pesquisa.","Foi refinado para o último ano (Past year). Total de 2108 results. Conseguiu pegar contexto interessante para a pesquisa, trazendo temáticas relevantes de compliance e ferramentos de desenvolvimento.",Foi refinado para o último ano (Past year). Total de 332 results. Resultados mais direcionados e voltados para a temática da pesquisa.
+Testada,2026-08-22,"(""software development"" OR ""software engineering"" OR SDLC OR DevOps OR ""CI/CD"") 
+AND 
+(""privacy by design"" OR ""privacy engineering"" OR ""policy as code"" OR ""compliance as code"" OR ""infrastructure as code"" OR IaC)",X,,,X,,,,"1100. Mais ruidoso, não comparável 1:1 com IEEE/CAPES",443 total. (164 de 2025/2026). Recorte técnico limpo; primeiro resultado já cai no tema,"144. Primeiro resultado: ""A Systematic Mapping Study on Privacy by Design in Software Engineering""; direto no alvo"
+Testada,2026-08-22,"(""software development"" OR ""software engineering"" OR DevOps OR SDLC)
+AND
+(""privacy by design"" OR ""privacy engineering"" OR ""policy as code"" OR ""compliance as code"")
+AND
+(LGPD OR GDPR OR PIPL)",X,,,X,X,X,X,414,57,10
+Final,2026-10-07,"(""software development"" OR ""software engineering"" OR SDLC OR DevOps OR ""CI/CD"")
+AND
+((""privacy by design"" OR ""privacy engineering"" OR ""policy as code"" OR ""compliance as code"" OR ""infrastructure as code"" OR IaC)
+OR
+(GDPR OR ""General Data Protection Regulation"" OR LGPD OR ""Lei Geral de Proteção de Dados"" OR PIPL OR ""Personal Information Protection Law""))",X,,,X,X,X,X,83,271,155

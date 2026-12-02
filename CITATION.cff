@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se você usar estes dados, cite-os como abaixo."
+type: dataset
+title: "Dados do mapeamento sistemático sobre governança e compliance regulatório no ciclo de desenvolvimento de software frente à LGPD, à GDPR e à PIPL"
+version: "1.0"
+date-released: "2026-12-01"
+authors:
+  - family-names: "Alves"
+    given-names: "Ana Beatriz Ximenes"
+    affiliation: "CESAR School"
+repository-code: "https://github.com/anabxalves/lgpd-gdpr-pipl-sdlc-msl"
+license: MIT
+abstract: "Planilha de trabalho de um mapeamento sistemático sobre governança e compliance regulatório no ciclo de desenvolvimento de software frente à LGPD, à GDPR e à PIPL: protocolo de busca, triagem, extração, cobertura dos requisitos R1-R10 e matriz de síntese, para literatura acadêmica e soluções de mercado."
+keywords:
+  - compliance as code
+  - privacy by design
+  - LGPD
+  - GDPR
+  - PIPL
+  - mapeamento sistemático
+  - SDLC
