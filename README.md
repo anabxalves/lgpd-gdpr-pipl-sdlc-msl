@@ -31,10 +31,19 @@ Cada fonte incluída recebeu uma ficha de extração (fase do ciclo, camada de a
 ├── README.md                 este arquivo
 ├── LICENSE                   MIT
 ├── CITATION.cff              metadados de citação (botão "Cite this repository")
+├── planilha_original/
+│   └── levantamento_bibliografico.xlsx   a planilha de trabalho, íntegra, como usada no TCC
 ├── dados/                    uma CSV por aba da planilha (00 a 12)
 └── docs/
     └── dicionario_de_dados.md   colunas, rótulos originais, valores e tratamentos
 ```
+
+### Planilha original
+
+A fonte de todos os dados é a planilha de trabalho usada na pesquisa, publicada **sem alterações** em [`planilha_original/levantamento_bibliografico.xlsx`](planilha_original/levantamento_bibliografico.xlsx) (exportação do Google Sheets, com as 13 abas, as fórmulas e a formatação). É essa a versão a que o TCC se refere; as CSVs de [`dados/`](dados/) são a mesma informação em formato aberto e legível por programas.
+
+- A planilha foi criada no Google Sheets. Para que as fórmulas das abas `Cobertura R1-R10 (Consolidado)` e `Matriz_de_Síntese` funcionem como na origem, abra o arquivo no Google Sheets. Em outros programas, como o Excel, os valores calculados aparecem, mas as fórmulas podem não recalcular.
+- Em caso de divergência, vale o conteúdo da planilha original; as CSVs só mudam a forma (ver "O que mudou em relação à planilha").
 
 ### Arquivos de dados
 
@@ -74,7 +83,7 @@ Os números citados no TCC (509 → 475 registros; 93 incluídos e 382 excluído
 
 ## O que mudou em relação à planilha
 
-Só a forma: cabeçalhos renomeados, linhas e colunas vazias removidas, hífens especiais trocados por hífen comum, datas em ISO 8601 e abas com fórmula exportadas como valores. As classificações, os motivos e as notas não foram alterados. A lista completa dos tratamentos está no dicionário de dados.
+Em relação à planilha original (`planilha_original/`), só a forma: cabeçalhos renomeados, linhas e colunas vazias removidas, hífens especiais trocados por hífen comum, datas em ISO 8601 e abas com fórmula exportadas como valores. As classificações, os motivos e as notas não foram alterados. A lista completa dos tratamentos está no dicionário de dados.
 
 ## O que não está aqui
 

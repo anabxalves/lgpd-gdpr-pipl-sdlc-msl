@@ -2,6 +2,8 @@
 
 Cada arquivo de `dados/` corresponde a uma aba da planilha *Levantamento Bibliográfico* usada no TCC. Para cada coluna, a tabela mostra o **nome no CSV**, o **rótulo original** da planilha, uma **descrição** e, quando a coluna tem poucos valores distintos, os **valores** encontrados (com a frequência).
 
+A planilha original, íntegra e sem alterações, está em `planilha_original/levantamento_bibliografico.xlsx`; os rótulos originais abaixo são os dessa planilha.
+
 ## Convenções gerais
 
 - Codificação UTF-8 (com BOM, para o Excel abrir corretamente os acentos), separador vírgula, aspas duplas nas células com vírgula ou quebra de linha.
@@ -14,7 +16,7 @@ Cada arquivo de `dados/` corresponde a uma aba da planilha *Levantamento Bibliog
 
 - Linhas e colunas vazias foram removidas.
 - Hífens especiais (U+2010 e U+2011, que o Google Sheets insere em alguns textos como `Título‑Resumo`) foram trocados por hífen comum (`-`); espaços não separáveis e espaços nas pontas das células foram removidos.
-- Datas no formato `dd/mm/aaaa` foram convertidas para ISO 8601 (622 células). Nenhuma data ficou sem conversão. Em `01_uso_ia.csv`, a data `30/11 a 01/12` (sem ano na planilha) foi lida como 2026-11-30/2026-12-01.
+- Datas no formato `dd/mm/aaaa` foram convertidas para ISO 8601 (622 células). Nenhuma data ficou sem conversão. Períodos como `13/11 a 27/11/2026` viraram `2026-11-13/2026-11-27`.
 - `10_cobertura_r1_r10.csv`, coluna `pct_cobertura`: `36,4%` virou `36.4` (número de 0 a 100, ponto decimal).
 - `05_triagem_literatura.csv`, coluna `grupo`: na planilha o grupo aparece só na primeira linha de cada bloco (células mescladas); no CSV foi repetido em todas as linhas do bloco.
 - `03_strings_candidatas.csv`: o cabeçalho de duas linhas da planilha (dimensões 1 a 7 e observações por base) virou uma linha só (`dim_1` … `dim_7`, `obs_acm`, `obs_ieee`, `obs_capes`).
