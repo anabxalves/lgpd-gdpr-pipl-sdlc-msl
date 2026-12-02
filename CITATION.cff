@@ -3,7 +3,7 @@ message: "Se você usar estes dados, cite-os como abaixo."
 type: dataset
 title: "Dados do mapeamento sistemático sobre governança e compliance regulatório no ciclo de desenvolvimento de software frente à LGPD, à GDPR e à PIPL"
 version: "1.0"
-date-released: "2026-12-01"
+date-released: "2026-12-02"
 authors:
   - family-names: "Alves"
     given-names: "Ana Beatriz Ximenes"
