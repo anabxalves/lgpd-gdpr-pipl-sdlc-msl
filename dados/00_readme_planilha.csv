@@ -1,0 +1,28 @@
+﻿secao,conteudo
+INSTRUÇÕES RÁPIDAS,"1) Plano_de_Busca (Literatura Acadêmica) e Plano_de_Busca (Soluções de Mercado): registre tema, pergunta, bases, strings e consultas de cada frente.
+2) Triagem (Literatura Acadêmica) e Triagem (Soluções de Mercado): registre todos os registros retornados e as decisões de inclusão e exclusão, usando as listas suspensas para padronizar os campos.
+3) Extração (Literatura Acadêmica) e Extração (Soluções de Mercado): ficha de extração dos estudos e das soluções incluídos, com a classificação e a cobertura das famílias R1 a R10. Cada campo segue os critérios e as escalas definidos na Metodologia.
+4) Matriz_de_Síntese: uma linha por estudo ou solução incluído, com as duas frentes juntas. Não devem ser digitadas as colunas B a K (fórmulas lidas das abas de Extração pelo ID) e a coluna R nas linhas de soluções (lida da Extração). As demais colunas são preenchidas na síntese; campo sem valor na extração ou na leitura recebe ""N/A"". Para incluir uma fonte nova, acrescente o ID na coluna A e copie as fórmulas da linha de cima. A descrição de cada coluna está na linha seguinte.
+5) Cobertura R1-R10 (Consolidado): contagem por família de requisitos, jurisdição (LGPD, GDPR, PIPL e Geral) e frente, calculada a partir das abas de Extração. Só a coluna Observações é digitada. A base das porcentagens é o número de fontes que declaram a jurisdição, e a ausência de menção a uma família não equivale a descumprimento.
+6) As listas de validação ficam em 'Listas' (não apagar). Você pode editar os termos conforme sua área.
+
+Dicas:
+• Use filtros (já habilitados) e congele a primeira linha para facilitar a navegação.
+• Padronize nomes (ex.: 'Estudo de Caso' vs 'Case Study').
+• Mantenha o mesmo ID da Triagem nas outras abas para rastreabilidade.
+• Para revisões, registre os critérios de inclusão/exclusão de forma objetiva."
+MATRIZ_DE_SÍNTESE: COLUNAS,"A ID | B Frente | C Referência ou solução | D Fase do ciclo | E Camada de atuação | F Mecanismo | G Grau de automação | H Jurisdição declarada | I Escopo jurisdicional (Única, Múltipla ou Geral) | J Nº de famílias R1–R10 com cobertura ""atende"" | K MQ que a fonte alimenta (MQ3 só se J > 0): todas lidas da Extração por fórmula.
+L Base da leitura: campos efetivamente lidos (título, resumo, palavras-chave ou documentação pública).
+M Observação sobre a base da leitura, ou N/A.
+N Palavras-chave de classificação: termos que sustentam a categoria, derivados de título, resumo e extração.
+O Categoria da taxonomia: tipo de abordagem A1 a A6, com os nomes definidos na dimensão D3 do TCC.
+P Lote (ciclo de classificação da taxonomia).
+Q Contribuição principal, em uma frase.
+R Lacuna ou limitação: lida da Extração nas soluções; ""N/A (não extraída)"" nos estudos, cuja ficha não registra limitações.
+S Uso no texto: seções do TCC em que a fonte aparece.
+T Candidata a exemplo na Discussão.
+U Texto completo necessário? | V Motivo da leitura completa."
+OUTRAS ABAS,"Levantamento_Inicial: matriz de busca do levantamento bibliográfico preliminar (dimensões, descritores e strings).
+Strings_Candidatas: variações de string testadas, com status, data e dimensões analíticas combinadas.
+Uso_IA: registro datado de usos de apoio ao longo da pesquisa.
+Listas: listas de validação das demais abas."
